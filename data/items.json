@@ -1,0 +1,53 @@
+[
+  {
+    "id": "001",
+    "name": "White Tee",
+    "category": "top",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#D1D5DB"
+    },
+    "material": "cotton",
+    "pattern": "solid",
+    "theme": "classic",
+    "formality": 1,
+    "season": "all",
+    "brand": "Demo",
+    "price": 19,
+    "image_url": "assets/white_tee.png"
+  },
+  {
+    "id": "002",
+    "name": "Indigo Jeans",
+    "category": "bottom",
+    "colors": {
+      "primary": "#374151",
+      "secondary": "#D1D5DB"
+    },
+    "material": "denim",
+    "pattern": "solid",
+    "theme": "workwear",
+    "formality": 2,
+    "season": "all",
+    "brand": "Demo",
+    "price": 49,
+    "image_url": "assets/indigo_jeans.png"
+  },
+  {
+    "id": "003",
+    "name": "White Sneakers",
+    "category": "shoes",
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#D1D5DB"
+    },
+    "material": "leather",
+    "pattern": "solid",
+    "theme": "street",
+    "formality": 1,
+    "season": "all",
+    "brand": "Demo",
+    "price": 79,
+    "image_url": "assets/white_sneakers.png"
+  }
+]

@@ -1,0 +1,3 @@
+ts,user,event,payload
+2025-08-08T11:03:32.239632,guest,generate_clicked,"{""seed_id"": ""001"", ""source"": ""catalog"", ""bias_theme"": ""classic"", ""avoid_loud"": true, ""prefer_neutrals"": false}"
+2025-08-08T11:04:44.617920,guest,generate_clicked,"{""seed_id"": ""001"", ""source"": ""catalog"", ""bias_theme"": ""classic"", ""avoid_loud"": true, ""prefer_neutrals"": false}"
